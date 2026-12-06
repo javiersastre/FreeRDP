@@ -17,6 +17,7 @@ if(NOT WIN32)
       TestFileFindFirstFileEx.c
       TestFileFindNextFile.c
       TestFileGetStdHandle.c
+      TestFileSetFilePointer.c
   )
 
   create_test_sourcelist(${MODULE_PREFIX}_SRCS ${${MODULE_PREFIX}_DRIVER} ${${MODULE_PREFIX}_TESTS})
